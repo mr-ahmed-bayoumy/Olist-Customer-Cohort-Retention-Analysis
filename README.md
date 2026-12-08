@@ -167,5 +167,5 @@ The project also investigates high-value customers and explores the relationship
 ---
 
 ## Author
-* **Ahmed Bayoumy** — Data Analyst & Business Intelligence Specialist
+* **Ahmed Bayoumy** — Data Analyst & Power BI Developer
 * [LinkedIn Profile](https://www.linkedin.com/) | [GitHub Portfolio](https://github.com/)
