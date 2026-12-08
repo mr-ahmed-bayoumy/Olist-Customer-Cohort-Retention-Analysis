@@ -164,8 +164,8 @@ The project also investigates high-value customers and explores the relationship
 - Cohort retention heatmap
 - Power user analysis
 - Delivery and review analysis
----
 
+---
 ## Author
-* **Ahmed Bayoumy** — Data Analyst & Power BI Developer
+* **Ahmed Bayoumy** — Data Analyst | Power BI Developer
 * [LinkedIn Profile](https://www.linkedin.com/) | [GitHub Portfolio](https://github.com/)
